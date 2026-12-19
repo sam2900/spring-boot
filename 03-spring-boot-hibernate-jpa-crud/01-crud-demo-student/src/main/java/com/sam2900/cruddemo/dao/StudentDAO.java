@@ -21,4 +21,9 @@ public interface StudentDAO {
 
     //3: Update
     void update(Student theStudent);
+
+    //4: Delete
+    void delete(Integer id);
+
+    int deleteAll();
 }

@@ -32,8 +32,25 @@ public class CruddemoApplication {
 			//queryForStudentsByLastName(studentDAO);
 
 			//3: Update objects
-			updateStudent(studentDAO);
+			//updateStudent(studentDAO);
+
+			//4: Delete objects
+			//deleteStudent(studentDAO);
+
+			//deleteAll
+			deleteAllStudents(studentDAO);
 		};
+	}
+
+	private void deleteAllStudents(StudentDAO studentDAO){
+		System.out.println("Deleting all students");
+		int numRowsDeleted = studentDAO.deleteAll();
+		System.out.println("Deleted row count: " + numRowsDeleted);
+	}
+
+	private void deleteStudent(StudentDAO studentDAO){
+		studentDAO.delete(1);
+		System.out.println("Student deleted with id: " + 1);
 	}
 
 	private void updateStudent(StudentDAO studentDAO){
