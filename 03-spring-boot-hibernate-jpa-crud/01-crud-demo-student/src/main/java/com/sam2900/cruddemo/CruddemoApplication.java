@@ -22,7 +22,7 @@ public class CruddemoApplication {
 			//1: Create
 			//custom code to create the student and pass studentDao
 			//createStudent(studentDAO);
-			//createMultipleStudents(studentDAO);
+			createMultipleStudents(studentDAO);
 
 			//2: Read
 			//readStudent(studentDAO);
@@ -38,7 +38,7 @@ public class CruddemoApplication {
 			//deleteStudent(studentDAO);
 
 			//deleteAll
-			deleteAllStudents(studentDAO);
+			//deleteAllStudents(studentDAO);
 		};
 	}
 
