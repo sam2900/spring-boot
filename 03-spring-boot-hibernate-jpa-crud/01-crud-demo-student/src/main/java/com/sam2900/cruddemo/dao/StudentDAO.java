@@ -18,4 +18,7 @@ public interface StudentDAO {
     List<Student> findAll();
 
     List<Student> findByLastName(String lastName);
+
+    //3: Update
+    void update(Student theStudent);
 }

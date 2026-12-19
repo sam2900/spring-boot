@@ -29,8 +29,27 @@ public class CruddemoApplication {
 
 			//2: Query objects
 			//queryForStudents(studentDAO);
-			queryForStudentsByLastName(studentDAO);
+			//queryForStudentsByLastName(studentDAO);
+
+			//3: Update objects
+			updateStudent(studentDAO);
 		};
+	}
+
+	private void updateStudent(StudentDAO studentDAO){
+		//find the student object using PK
+		int studentId = 1;
+		System.out.println("Getting student with id: " + studentId);
+
+		Student myStudent = studentDAO.findById(studentId);
+		System.out.println("Updating student ...");
+
+		//change first name to Scooby
+		myStudent.setFirstName("Scooby");
+		//update the student object
+		studentDAO.update(myStudent);
+
+		System.out.println("Updated student: " + myStudent);
 	}
 
 	private void queryForStudentsByLastName(StudentDAO studentDAO){
