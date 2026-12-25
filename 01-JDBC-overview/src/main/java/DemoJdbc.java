@@ -41,6 +41,8 @@ public class DemoJdbc {
 
         //CRUD Operations
         //sql query changes and the method we use here is execute()
+        //update for update and delete is, we need to change the below query
+        //it returns false, the statement
 //        st.execute("insert into student values (6,'Ada',100)");
 
         //prepared statements
